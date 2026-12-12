@@ -774,6 +774,9 @@ namespace SoccerOpenServer.Migrations
                     b.Property<int>("CrossingMentality")
                         .HasColumnType("int");
 
+                    b.Property<int>("DefensiveLine")
+                        .HasColumnType("int");
+
                     b.Property<bool>("EarlyCrosses")
                         .HasColumnType("bit");
 
