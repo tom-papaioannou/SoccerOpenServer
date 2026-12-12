@@ -3,6 +3,7 @@
     public enum DefensiveLine
     {
         DeepDefence = 0,
-        HighLine = 1
+        Balanced = 1,
+        HighLine = 2
     }
 }

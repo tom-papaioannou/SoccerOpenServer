@@ -794,6 +794,9 @@ namespace SoccerOpenServer.Migrations
                     b.Property<int>("PassingMentality")
                         .HasColumnType("int");
 
+                    b.Property<int>("PressingLine")
+                        .HasColumnType("int");
+
                     b.Property<int>("TacticMentality")
                         .HasColumnType("int");
 

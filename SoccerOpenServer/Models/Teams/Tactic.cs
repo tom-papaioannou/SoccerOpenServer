@@ -27,6 +27,7 @@ namespace SoccerOpenServer.Models.Teams
         public CrossingMentality CrossingMentality { get; set; } = CrossingMentality.Mixed;
 
         public DefensiveLine DefensiveLine { get; set; } = DefensiveLine.DeepDefence;
+        public PressingLine PressingLine { get; set; } = PressingLine.MidPress;
 
         public bool AttackLeft { get; set; } = true;
         public bool AttackMiddle { get; set; } = true;
