@@ -28,6 +28,7 @@ namespace SoccerOpenServer.Models.Teams
 
         public DefensiveLine DefensiveLine { get; set; } = DefensiveLine.DeepDefence;
         public PressingLine PressingLine { get; set; } = PressingLine.MidPress;
+        public TacklingMentality TacklingMentality { get; set; } = TacklingMentality.Medium;
 
         public bool AttackLeft { get; set; } = true;
         public bool AttackMiddle { get; set; } = true;
